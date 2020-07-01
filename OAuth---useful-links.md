@@ -2,6 +2,12 @@
 - https://babelouest.github.io/glewlwyd/docs/GETTING_STARTED.html
 - https://babelouest.github.io/glewlwyd/docs/OAUTH2.html
 - https://www.oauth.com/
+- https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/
+- https://developer.okta.com/blog/2019/02/04/create-and-verify-jwts-in-php
+- https://coderexample.com/restful-api-in-lumen-a-laravel-micro-framework/
+- https://medium.com/tech-tajawal/jwt-authentication-for-lumen-5-6-2376fd38d454
+- https://auth0.com/blog/developing-restful-apis-with-lumen/
+- https://oauth.net/2/jwt/
 - https://jwt.io/
 - https://tools.ietf.org/html/rfc7636 (PKCE)
 - http://www.fail2ban.org/wiki/index.php/MANUAL_0_8
