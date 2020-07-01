@@ -1,0 +1,7 @@
+- https://auth0.com/blog/developing-restful-apis-with-lumen/
+- https://babelouest.github.io/glewlwyd/docs/GETTING_STARTED.html
+- https://babelouest.github.io/glewlwyd/docs/OAUTH2.html
+- https://www.oauth.com/
+- https://jwt.io/
+- https://tools.ietf.org/html/rfc7636 (PKCE)
+- http://www.fail2ban.org/wiki/index.php/MANUAL_0_8
