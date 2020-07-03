@@ -3,6 +3,7 @@
 - https://babelouest.github.io/glewlwyd/docs/OAUTH2.html
 - https://www.oauth.com/
 - https://auth0.com/blog/refresh-tokens-what-are-they-and-when-to-use-them/
+- https://medium.com/tech-tajawal/jwt-authentication-for-lumen-5-6-2376fd38d454
 - https://developer.okta.com/blog/2019/02/04/create-and-verify-jwts-in-php
 - https://coderexample.com/restful-api-in-lumen-a-laravel-micro-framework/
 - https://medium.com/tech-tajawal/jwt-authentication-for-lumen-5-6-2376fd38d454
